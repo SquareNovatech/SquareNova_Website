@@ -103,7 +103,7 @@ export default function Hero() {
                   <p className="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
                     Square Nova Tech
                   </p>
-                  <p className="text-zinc-500 text-sm mt-1 uppercase tracking-widest">Private Limited</p>
+                  <p className="text-zinc-500 text-sm mt-1 uppercase tracking-widest">LLP</p>
                 </div>
 
                 <div className="glow-line" />

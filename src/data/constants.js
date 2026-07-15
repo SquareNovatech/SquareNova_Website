@@ -1,12 +1,12 @@
 export const COMPANY = {
   name: 'Square Nova TECH',
-  legalName: 'Square Nova TECH Private Limited',
+  legalName: 'Square Nova TECH LLP',
   tagline: 'Transforming Ideas into Intelligent Digital Solutions',
   email: 'admin@squarenovatech.com',
   website: 'https://squarenovatech.com',
   facebook: 'Square Nova TECH',
   description:
-    'Square Nova TECH Private Limited is a technology-driven company focused on building scalable, secure, and user-friendly digital solutions. The company specializes in Artificial Intelligence, Android App Development, Web Development, Cloud Solutions, Research & Innovation, and Digital Transformation.',
+    'Square Nova TECH LLP is a technology-driven company focused on building scalable, secure, and user-friendly digital solutions. The company specializes in Artificial Intelligence, Android App Development, Web Development, Cloud Solutions, Research & Innovation, and Digital Transformation.',
   mission:
     'To empower businesses and individuals through innovative technology solutions that create real-world impact.',
   vision:

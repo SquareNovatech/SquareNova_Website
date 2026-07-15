@@ -1,6 +1,6 @@
 # Square Nova TECH — Company Website 
 
-Modern, premium corporate website for **Square Nova TECH Private Limited**.
+Modern, premium corporate website for **Square Nova TECH LLP**.
 
 ## Tech Stack
 

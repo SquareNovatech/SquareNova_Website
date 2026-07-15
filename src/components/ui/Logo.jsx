@@ -56,7 +56,7 @@ export default function Logo({
       {showMark && <BrandMark className={cfg.mark} />}
       <div className="min-w-0">
         <span className={`block ${cfg.title}`}>Square Nova Tech</span>
-        {showTagline && <span className={`block mt-1 ${cfg.tagline}`}>Private Limited</span>}
+        {showTagline && <span className={`block mt-1 ${cfg.tagline}`}>LLP</span>}
         {subtitle && <span className={`block mt-2 ${cfg.tagline}`}>{subtitle}</span>}
       </div>
     </div>
